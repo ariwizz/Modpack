@@ -1,0 +1,279 @@
+{
+  "nombre": "Modpack",
+  "version": "2026-12-08 09:58",
+  "minecraft": "1.21.1",
+  "fabric": null,
+  "java": 21,
+  "mods": [
+    {
+      "archivo": "CandadosYAuras-Fabric-1.21.1-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/CandadosYAuras-Fabric-1.21.1-1.0.2.jar",
+      "sha1": "d47da1a79edb7204ff13b6790cc0886d82e52519"
+    },
+    {
+      "archivo": "Chunky-Fabric-1.4.23.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/Chunky-Fabric-1.4.23.jar",
+      "sha1": "6c8098fc0f124c7b6492de60db0108747f7f9821"
+    },
+    {
+      "archivo": "ChunkyBorder-1.2.18.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ChunkyBorder-1.2.18.jar",
+      "sha1": "052b14bb201ee9c192afb7b29a281ab8c46f58f4"
+    },
+    {
+      "archivo": "CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/CrashAssistant-fabric-1.20.2-1.21.4-1.11.12.jar",
+      "sha1": "77001af81df5b141198807cfbae7d0903dd4293a"
+    },
+    {
+      "archivo": "CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
+      "sha1": "bc902bd297c54d50b1ed7ffd2036464c970b0703"
+    },
+    {
+      "archivo": "CustomSkinLoader_Fabric-14.26.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/CustomSkinLoader_Fabric-14.26.1.jar",
+      "sha1": "fcfc6bbee1535be771b4d6b3124281236b1f4475"
+    },
+    {
+      "archivo": "DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/DEDsafio4FanByNavithLabs-1.4.22-1.21.1.jar",
+      "sha1": "016f2c9b927aff8af5c16c007a4ec0914df3d9b2"
+    },
+    {
+      "archivo": "Iceberg-1.21.1-fabric-1.3.2.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/Iceberg-1.21.1-fabric-1.3.2.jar",
+      "sha1": "170e30bf93ccba6d80dd481eedddae16cb549d29"
+    },
+    {
+      "archivo": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
+      "sha1": "5067bdff1d5cc6d2dd89986f98bd8bd7ae62fb98"
+    },
+    {
+      "archivo": "ImmersiveUI-FABRIC-0.3.3+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ImmersiveUI-FABRIC-0.3.3%2B1.21.1.jar",
+      "sha1": "ec425f712f358fe97e3b80c6e3922b73ab529b17"
+    },
+    {
+      "archivo": "ItemBorders-1.21-fabric-1.2.5.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ItemBorders-1.21-fabric-1.2.5.jar",
+      "sha1": "be585baafcfe1f6b972b8a819f66177d3b1b985b"
+    },
+    {
+      "archivo": "OctoLib-FABRIC-0.6.2+1.21.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/OctoLib-FABRIC-0.6.2%2B1.21.jar",
+      "sha1": "e18bf47209c43d2eff882fd906f2cafd887b7378"
+    },
+    {
+      "archivo": "Prism-1.21.1-fabric-1.0.11.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/Prism-1.21.1-fabric-1.0.11.jar",
+      "sha1": "feb245033bce5560ad0243b0ff519590ea9e3664"
+    },
+    {
+      "archivo": "TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "sha1": "cbaea35f0d8a7b90593d5c0fd06535a875d152a8"
+    },
+    {
+      "archivo": "architectury-13.0.11-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/architectury-13.0.11-fabric.jar",
+      "sha1": "18200609d4c3571c4237b50884966f6fd82431ea"
+    },
+    {
+      "archivo": "armorsdedsafio4-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/armorsdedsafio4-1.0.0.jar",
+      "sha1": "2cfab64f75cfdb1bccefed17f596a9332682b0b6"
+    },
+    {
+      "archivo": "bloques-phora-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/bloques-phora-1.0.0.jar",
+      "sha1": "0d1b221f0587a127dad5bec71424d6683bf12b07"
+    },
+    {
+      "archivo": "chunky-offline-v1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/chunky-offline-v1.1.0.jar",
+      "sha1": "5783f3ec055a3e5f369cfd169d62c2c2f4da44d4"
+    },
+    {
+      "archivo": "cloth-config-15.0.140-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/cloth-config-15.0.140-fabric.jar",
+      "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4"
+    },
+    {
+      "archivo": "explosive-enhancement-1.3.2-1.21-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/explosive-enhancement-1.3.2-1.21-1.21.1.jar",
+      "sha1": "07725f58e05d46e1a3d9bb774e6b96c6fbe5dcb5"
+    },
+    {
+      "archivo": "fabric-api-0.116.17+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/fabric-api-0.116.17%2B1.21.1.jar",
+      "sha1": "810b2b0195371a012906241d8b85a32a1d6de53c"
+    },
+    {
+      "archivo": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+    },
+    {
+      "archivo": "ferritecore-7.0.3-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ferritecore-7.0.3-fabric.jar",
+      "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+    },
+    {
+      "archivo": "fragmentum-5.4.0+1.21.1-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/fragmentum-5.4.0%2B1.21.1-fabric.jar",
+      "sha1": "12e3be8e600fe26fe6f023441e96dc80712e2ab8"
+    },
+    {
+      "archivo": "ftb-library-fabric-2101.1.40.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/ftb-library-fabric-2101.1.40.jar",
+      "sha1": "d548ddafa24d163aea634fd88d5f3608d4ec35a2"
+    },
+    {
+      "archivo": "geckolib-fabric-1.21.1-4.7.5.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/geckolib-fabric-1.21.1-4.7.5.jar",
+      "sha1": "ae73db877dbee72400fa1979e1e4186542d232de"
+    },
+    {
+      "archivo": "immersive-hotbar-1.2.2-1.21-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/immersive-hotbar-1.2.2-1.21-1.21.1.jar",
+      "sha1": "b2809b3f433eaa5805e23a7ccb950b71051e2f89"
+    },
+    {
+      "archivo": "jixsafio-menu-1.0.4.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/jixsafio-menu-1.0.4.jar",
+      "sha1": "63ebdde51c7335e7b423cf06697176bb9d829ae6"
+    },
+    {
+      "archivo": "jixsafio-menu-1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/jixsafio-menu-1.0.5.jar",
+      "sha1": "84a1139d78732a86bd25f77fb24ff12b03890854"
+    },
+    {
+      "archivo": "jixsafio-pausemenu-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/jixsafio-pausemenu-1.0.1.jar",
+      "sha1": "ba4ac51233b05cc8f1b855167c96e5ebc2c27156"
+    },
+    {
+      "archivo": "letrabloque-fabric-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/letrabloque-fabric-1.0.0.jar",
+      "sha1": "a74c7c17d13360a085f2efbb7844cb643953b546"
+    },
+    {
+      "archivo": "litematica-fabric-1.21-0.19.61.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/litematica-fabric-1.21-0.19.61.jar",
+      "sha1": "efce2dd7118b1e61c8aa461bd8cc9902907dd863"
+    },
+    {
+      "archivo": "litematica-server-paster-v1.3.14-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/litematica-server-paster-v1.3.14-mc1.21.1.jar",
+      "sha1": "8789757734d80c28d795ab641b3e47029a88199b"
+    },
+    {
+      "archivo": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+    },
+    {
+      "archivo": "lootr-fabric-1.21.1-1.11.38.127.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "sha1": "6671786d4c36a33dcefff85d757022c2a8ed535f"
+    },
+    {
+      "archivo": "malilib-fabric-1.21-0.21.10.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/malilib-fabric-1.21-0.21.10.jar",
+      "sha1": "e2699ef71618c54fc03c6c8b28e336603596dcef"
+    },
+    {
+      "archivo": "mathgulag-fabric-1.1.1-bomba-pass.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/mathgulag-fabric-1.1.1-bomba-pass.jar",
+      "sha1": "79ca05b5854dcab4c05282a212bc25b4d95551d2"
+    },
+    {
+      "archivo": "menumobsx-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/menumobsx-1.0.0.jar",
+      "sha1": "728082f0ad2272d1e4b3d40f833009e5b8852272"
+    },
+    {
+      "archivo": "mezz_config-1.21.1-fabric-0.6.8.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/mezz_config-1.21.1-fabric-0.6.8.jar",
+      "sha1": "e9351cf60199e3a2db427342f33a18949c0dc67e"
+    },
+    {
+      "archivo": "modmenu-11.0.5.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/modmenu-11.0.5.jar",
+      "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d"
+    },
+    {
+      "archivo": "obscure_tooltips-fabric-1.21.1-4.2.5.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
+      "sha1": "521009811737f73ae5e9a8a7e07aef9fcc5931dc"
+    },
+    {
+      "archivo": "owo-lib-0.12.15.4+1.21.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/owo-lib-0.12.15.4%2B1.21.jar",
+      "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d"
+    },
+    {
+      "archivo": "plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "sha1": "1465f749d64c0861a5c91ec249167e9a59a6b1c0"
+    },
+    {
+      "archivo": "pv-addon-groups-gui-fabric-1.21.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/pv-addon-groups-gui-fabric-1.21.1-1.0.0.jar",
+      "sha1": "527aac81961dd6818d42cb91b66e1ba6f6e72e00"
+    },
+    {
+      "archivo": "pv-voice-changer-1.8.0-fabric-1.21.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/pv-voice-changer-1.8.0-fabric-1.21.jar",
+      "sha1": "31b698f60b6def4b394e792b9990db030bc89685"
+    },
+    {
+      "archivo": "pv-volume-booster-1.1.0-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/pv-volume-booster-1.1.0-fabric.jar",
+      "sha1": "7cca47d7420da9067e6875ff0028d843f1dc25b8"
+    },
+    {
+      "archivo": "qumara-4.2.7-dragon-roar-and-music.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/qumara-4.2.7-dragon-roar-and-music.jar",
+      "sha1": "8a4e35c686a010ac32cdce0d874c0d005850b934"
+    },
+    {
+      "archivo": "sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
+      "sha1": "39df00f8a5baeeeff4bf0226997e958d89fe0c93"
+    },
+    {
+      "archivo": "sodium-fabric-0.8.13+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+      "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1"
+    },
+    {
+      "archivo": "supernave-1_3_2.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/supernave-1_3_2.jar",
+      "sha1": "cf00d14aa7a9f646bb158de712e351aab77111c2"
+    },
+    {
+      "archivo": "voicechat-fabric-1.21.1-2.6.22.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "sha1": "2b3f229ed746955b756807a92e09e9a32d636776"
+    },
+    {
+      "archivo": "watermedia-2.1.37.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/watermedia-2.1.37.jar",
+      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f"
+    },
+    {
+      "archivo": "worldedit-mod-7.3.8.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/worldedit-mod-7.3.8.jar",
+      "sha1": "924fe181a29bd66be6783f6d589968ab0ee02250"
+    },
+    {
+      "archivo": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "url": "https://raw.githubusercontent.com/ariwizz/Modpack/main/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0"
+    }
+  ]
+}
