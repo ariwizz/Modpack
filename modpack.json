@@ -1,6 +1,6 @@
 {
   "nombre": "Modpack",
-  "version": "2026-12-08 10:35",
+  "version": "2026-12-08 10:42",
   "minecraft": "1.21.1",
   "fabric": null,
   "java": 21,
@@ -139,16 +139,6 @@
       "archivo": "immersive-hotbar-1.2.2-1.21-1.21.1.jar",
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/immersive-hotbar-1.2.2-1.21-1.21.1.jar",
       "sha1": "b2809b3f433eaa5805e23a7ccb950b71051e2f89"
-    },
-    {
-      "archivo": "jixsafio-menu-1.0.4.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/jixsafio-menu-1.0.4.jar",
-      "sha1": "63ebdde51c7335e7b423cf06697176bb9d829ae6"
-    },
-    {
-      "archivo": "jixsafio-menu-1.0.5.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/jixsafio-menu-1.0.5.jar",
-      "sha1": "84a1139d78732a86bd25f77fb24ff12b03890854"
     },
     {
       "archivo": "jixsafio-pausemenu-1.0.1.jar",
