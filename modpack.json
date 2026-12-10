@@ -1,6 +1,6 @@
 {
   "nombre": "Modpack",
-  "version": "2026-12-09 02:14",
+  "version": "2026-12-10 10:20",
   "minecraft": "1.21.1",
   "fabric": null,
   "java": 21,
@@ -347,13 +347,6 @@
       "selladoSha1": "32b9646bfdfdb8ce3fa3f775a227bf2891134afb"
     },
     {
-      "sellado": "9fb6cdb047cf9dffbd96.pak",
-      "jar": "9fb6cdb047cf9dffbd96.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/9fb6cdb047cf9dffbd96.pak",
-      "sha1": "cf00d14aa7a9f646bb158de712e351aab77111c2",
-      "selladoSha1": "ac31cc40b9918bdb400017cb2fd19234ed660788"
-    },
-    {
       "sellado": "9d3c72a65b666a048d84.pak",
       "jar": "9d3c72a65b666a048d84.jar",
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/9d3c72a65b666a048d84.pak",
@@ -382,7 +375,120 @@
       "selladoSha1": "38bf8adfe92222bf6d9ee95e475b5be25697f53b"
     }
   ],
-  "modelos": [],
+  "modelos": [
+    {
+      "archivo": "Churri.cpmmodel",
+      "sellado": "f8647d87d1b9fb13f6ce.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/f8647d87d1b9fb13f6ce.pak",
+      "sha1": "6e12490bca827488680ab90733b412bac6bc9d77",
+      "selladoSha1": "fc47abc72c357759158f176111e5d17956fa4441"
+    },
+    {
+      "archivo": "En.cpmmodel",
+      "sellado": "d45034dc6ce71c5f2a78.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/d45034dc6ce71c5f2a78.pak",
+      "sha1": "635597f1ba4dc6313d45d6bc97005442908be1ed",
+      "selladoSha1": "47ea5ddee5fb87e4d0b135164df8fa52b0e9b9ad"
+    },
+    {
+      "archivo": "Juanesnutria.cpmmodel",
+      "sellado": "2471a44bf6964740aa79.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/2471a44bf6964740aa79.pak",
+      "sha1": "b67c12d01f64e508a985c66b3695fd9462f4ddc3",
+      "selladoSha1": "f7fe0de5af67f08fa55559535cb986be6db2f231"
+    },
+    {
+      "archivo": "NutriaCalabaza.cpmmodel",
+      "sellado": "019e32cd30ac8741db9c.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/019e32cd30ac8741db9c.pak",
+      "sha1": "f818c05b9c33a895ae6a7c13f21e0d38cd9919ae",
+      "selladoSha1": "495653c1cd75f7ae194f10ba9b0ba993a4300de9"
+    },
+    {
+      "archivo": "diabli.cpmmodel",
+      "sellado": "002830b495664c558ee0.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/002830b495664c558ee0.pak",
+      "sha1": "327e3833e744e82529a53e181951571f9905ca54",
+      "selladoSha1": "8a084ff7c947dc839567d989486d42382374a7ea"
+    },
+    {
+      "archivo": "nutria.cpmmodel",
+      "sellado": "ed5781b6bc283d5db61b.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/ed5781b6bc283d5db61b.pak",
+      "sha1": "d2d5d8ccdbf5c7152dcf1755ecc02a845bd71444",
+      "selladoSha1": "e2b0917ecd175b34e6c7166756d5adad1b7a8679"
+    },
+    {
+      "archivo": "nutriabeja.cpmmodel",
+      "sellado": "294cf49f27f8b35e7ed7.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/294cf49f27f8b35e7ed7.pak",
+      "sha1": "4bddf1ae88f4d0d22703c5e5cef66c3afc0777f5",
+      "selladoSha1": "4a92b0f02592453018c129685ab8a4d4168f7839"
+    },
+    {
+      "archivo": "nutriadetective.cpmmodel",
+      "sellado": "564921d3198ba530e131.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/564921d3198ba530e131.pak",
+      "sha1": "cd9d698563327e27512b899f659778033c9d4ac5",
+      "selladoSha1": "4a75aef50547b9c2b1e04a2f277dc98a708c890e"
+    },
+    {
+      "archivo": "nutriaia.cpmmodel",
+      "sellado": "89328e37318cd9c427eb.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/89328e37318cd9c427eb.pak",
+      "sha1": "e4937c3d146a83815a4741e71b0572914348bfb3",
+      "selladoSha1": "795651cbe9dfa504cd759856bae60c7ecb14d193"
+    },
+    {
+      "archivo": "nutriajolotelegante.cpmmodel",
+      "sellado": "cac926d977b8bf4de16c.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/cac926d977b8bf4de16c.pak",
+      "sha1": "bfa088c27d19c70b0ca81c6c7151e2ccf59b7d98",
+      "selladoSha1": "ac365d17e1274c7621b689c1a738ca617496e147"
+    },
+    {
+      "archivo": "nutrianeitor.cpmmodel",
+      "sellado": "4703c7cf65635f1ed89b.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/4703c7cf65635f1ed89b.pak",
+      "sha1": "0a2ff0cd4cfc085639240979efbaa24570c11519",
+      "selladoSha1": "a9168e67ff50cb7f30f0c548f18fa5cc54950375"
+    },
+    {
+      "archivo": "p23.cpmmodel",
+      "sellado": "5c25e01e84e6404da654.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/5c25e01e84e6404da654.pak",
+      "sha1": "62eb9803e9f89aafc1647a06948056ff0b1b73f2",
+      "selladoSha1": "5dc572f8cfec5a63d5a6daedce8d811ea3a672f9"
+    },
+    {
+      "archivo": "papunutria.cpmmodel",
+      "sellado": "5f5109a2195acdd13b0c.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/5f5109a2195acdd13b0c.pak",
+      "sha1": "42af2da34637a06c1ee02c2ae13197fce0708f11",
+      "selladoSha1": "6ee91ca7de2f8ee8783ba2c5e47b7f6f6aad7551"
+    },
+    {
+      "archivo": "parcenutria.cpmmodel",
+      "sellado": "a0cb02720ea8030559c5.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/a0cb02720ea8030559c5.pak",
+      "sha1": "7d30d18b431e71d1dfad3725a0ebbe0d2f09e6e1",
+      "selladoSha1": "9c2eacd2670f8e99e70a984770ced6bdc75fc8e2"
+    },
+    {
+      "archivo": "sombrita.cpmmodel",
+      "sellado": "4c7574bfeaa93906c87b.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/4c7574bfeaa93906c87b.pak",
+      "sha1": "ce1bc7f8a7dae59a2a10ae9f7bcce5304ba02107",
+      "selladoSha1": "5cbce5e0dd409f4716701d803bc9df1812826ca2"
+    },
+    {
+      "archivo": "unicornio.cpmmodel",
+      "sellado": "aef229daf30e5160bca5.pak",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/aef229daf30e5160bca5.pak",
+      "sha1": "ecfe0ec82534550a939c9baa8993c392dce80f21",
+      "selladoSha1": "e2a15f23763ea6fd40321caf66ec61017977b67c"
+    }
+  ],
   "config": [
     {
       "ruta": "jixsafio-menu.properties",
