@@ -1,6 +1,6 @@
 {
   "nombre": "Modpack",
-  "version": "2026-12-10 10:20",
+  "version": "2026-12-10 23:02",
   "minecraft": "1.21.1",
   "fabric": null,
   "java": 21,
@@ -116,6 +116,13 @@
       "selladoSha1": "50043b1ae6789bea33e5ebc6b09bc0baa25057d0"
     },
     {
+      "sellado": "2223da7f0dd64f68dca4.pak",
+      "jar": "2223da7f0dd64f68dca4.jar",
+      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/2223da7f0dd64f68dca4.pak",
+      "sha1": "e80833de4e63ca58635d0d112b7f276b7319fcef",
+      "selladoSha1": "2c62f689874a43182af3f7ac363a099ce9b825ba"
+    },
+    {
       "sellado": "472fa19bb72cb0d1ffc3.pak",
       "jar": "472fa19bb72cb0d1ffc3.jar",
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/472fa19bb72cb0d1ffc3.pak",
@@ -219,20 +226,6 @@
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/30e5cad3a73bfa5515a7.pak",
       "sha1": "a74c7c17d13360a085f2efbb7844cb643953b546",
       "selladoSha1": "fcd09e388b7a647d9ba0517e8ad6e1652d4e697b"
-    },
-    {
-      "sellado": "bd1a10359718be001053.pak",
-      "jar": "bd1a10359718be001053.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/bd1a10359718be001053.pak",
-      "sha1": "efce2dd7118b1e61c8aa461bd8cc9902907dd863",
-      "selladoSha1": "533bf2129ad66e259c187e3271c091bb02ebd991"
-    },
-    {
-      "sellado": "9c19bf973ecf1dd45d1a.pak",
-      "jar": "9c19bf973ecf1dd45d1a.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/9c19bf973ecf1dd45d1a.pak",
-      "sha1": "8789757734d80c28d795ab641b3e47029a88199b",
-      "selladoSha1": "f30076f5937c96fe57771c8759738f63f85f6a46"
     },
     {
       "sellado": "df52c184d00908371147.pak",
@@ -345,13 +338,6 @@
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/a8c2f95dc00400cc4eeb.pak",
       "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
       "selladoSha1": "32b9646bfdfdb8ce3fa3f775a227bf2891134afb"
-    },
-    {
-      "sellado": "9d3c72a65b666a048d84.pak",
-      "jar": "9d3c72a65b666a048d84.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/9d3c72a65b666a048d84.pak",
-      "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
-      "selladoSha1": "9c23ccc211a8e4982af5ab41c15e050ee9d690bd"
     },
     {
       "sellado": "a3b1cc81c12583945a54.pak",
@@ -497,5 +483,6 @@
       "sha1": "9b62b7350fbce0bd47d13f19a5eaa4e10342f8fc",
       "selladoSha1": "6ef5ffded939b416e888a117b46d020fe1afeb62"
     }
-  ]
+  ],
+  "teclas": {}
 }
