@@ -1,6 +1,6 @@
 {
   "nombre": "Modpack",
-  "version": "2026-12-10 23:02",
+  "version": "2026-12-11 17:38",
   "minecraft": "1.21.1",
   "fabric": null,
   "java": 21,
@@ -121,13 +121,6 @@
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/2223da7f0dd64f68dca4.pak",
       "sha1": "e80833de4e63ca58635d0d112b7f276b7319fcef",
       "selladoSha1": "2c62f689874a43182af3f7ac363a099ce9b825ba"
-    },
-    {
-      "sellado": "472fa19bb72cb0d1ffc3.pak",
-      "jar": "472fa19bb72cb0d1ffc3.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/472fa19bb72cb0d1ffc3.pak",
-      "sha1": "2cfab64f75cfdb1bccefed17f596a9332682b0b6",
-      "selladoSha1": "d697c4dfd8e9bc580d30e13dd51df3ed4cd367ed"
     },
     {
       "sellado": "6758b428d1d16e98b1be.pak",
@@ -319,13 +312,6 @@
       "selladoSha1": "7cdb59a300a4ebafce029a10d748f58fc9e75043"
     },
     {
-      "sellado": "e6cf01711822aecda8bf.pak",
-      "jar": "e6cf01711822aecda8bf.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/e6cf01711822aecda8bf.pak",
-      "sha1": "8a4e35c686a010ac32cdce0d874c0d005850b934",
-      "selladoSha1": "017b191315fe888262d08314fa548ea5d5797ede"
-    },
-    {
       "sellado": "2db09b3b9e93ad5382ce.pak",
       "jar": "2db09b3b9e93ad5382ce.jar",
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/2db09b3b9e93ad5382ce.pak",
@@ -338,13 +324,6 @@
       "url": "https://github.com/ariwizz/Modpack/releases/download/mods/a8c2f95dc00400cc4eeb.pak",
       "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
       "selladoSha1": "32b9646bfdfdb8ce3fa3f775a227bf2891134afb"
-    },
-    {
-      "sellado": "a3b1cc81c12583945a54.pak",
-      "jar": "a3b1cc81c12583945a54.jar",
-      "url": "https://github.com/ariwizz/Modpack/releases/download/mods/a3b1cc81c12583945a54.pak",
-      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
-      "selladoSha1": "cc3726f667ad9c41c9be3d99faea39d5aa5dd095"
     },
     {
       "sellado": "b5bf8a5bef36542ef803.pak",
